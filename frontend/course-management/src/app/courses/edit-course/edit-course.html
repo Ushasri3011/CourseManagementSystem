@@ -1,0 +1,36 @@
+
+<h2>Edit Course</h2>
+
+<form [formGroup]="editcourseForm" (ngSubmit)="onSubmit()">
+
+  <div>
+    <label>Title</label>
+    <input type="text" formControlName="title">
+  </div>
+
+  <br>
+
+  <div>
+    <label>Description</label>
+    <input type="text" formControlName="description">
+  </div>
+
+  <br>
+
+  <div>
+    <label>Duration</label>
+    <input type="number" formControlName="duration">
+  </div>
+
+  <br>
+
+  <div>
+    <label>Fees</label>
+    <input type="number"  formControlName="fees">
+  </div>
+
+  <br>
+
+  <button type="submit">Save</button>
+
+</form>

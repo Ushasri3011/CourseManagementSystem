@@ -1,0 +1,26 @@
+
+<h2>Courses</h2>
+<h3>Total Courses: {{ courses.length }}</h3>
+<table border="1">
+  <tr>
+    <th>Id</th>
+    <th>Title</th>
+    <th>Description</th>
+    <th>Duration</th>
+    <th>Fees</th>
+  </tr>
+
+ 
+<tr  *ngFor="let course of courses()">
+  <td>{{course.id}}</td>
+  <td>{{course.title}}</td>
+  <td>{{course.description}}</td>
+  <td>{{course.duration}}</td>
+  <td>{{course.fees}}</td>
+  <td><button (click)="editCourse(course.id)">Edit</button></td>
+  <td><button (click)="DeleteCourse(course.id)">Delete</button></td>
+  
+</tr>
+
+
+</table>
